@@ -1,0 +1,51 @@
+famille	cle	nom	groupe	remarque
+fN	vol/Gaussian	Gaussian	volume
+fN	vol/square	Cube	volume
+fN	vol/disk	Ball	volume
+fN	vol/octahedron	Octahedron	volume
+fN	vol/tetrahedron	Tetrahedron	volume
+fN	vol/cone	Cone	volume
+fN	prisme/disk	Cylinder	volume
+fN	prisme/hexagon	Hexagonal prism	volume
+fN	prisme/triangle	Triangle prism	volume
+fN	surf/cube_peau	Cube skin	surface
+fN	surf/ring	Sphere (ring)	hors article	perfect sphere of shapes.py (ring, W = 0, Z = None), 12 800 only; the reference is sphere_x0
+fN	surf/octaedre_peau	Octahedron skin	surface
+fN	surf/faces	Tetrahedron skin	surface
+fN	surf/cone_creux	Cone skin	surface
+fN	prisme/ring	Cylinder tube	surface
+fN	prisme/hexagone_creux	Hexagonal tube	surface
+fN	prisme/triangle_creux	Triangle tube	surface
+fN	prisme/reuleaux	Reuleaux tube	surface
+fN	surf/sphere_paires	Antipodal caps	surface
+fN	surf/sphere_tetra	Tetrahedral caps	surface
+fN	surf/reuleaux_rev	Reuleaux spindle	surface
+fN	surf/ellipsoide	Gentle ellipsoid	surface
+fN	surf/cercle	Circle	hors article	line, kept for the record
+fN	surf/cercle_apex	Circle + apex	hors article	line, kept for the record (replaced by the bishop in the paper)
+fN	etire/square	Cube	volume	elongation: e read in the key (_e<e>)
+fN	etire/tetrahedron	Tetrahedron	volume	elongation
+fN	etire/cone	Cone	volume	elongation
+fN	etire/faces	Tetrahedron skin	surface	elongation
+fN	etire/cone_creux	Cone skin	surface	elongation
+fN	etire/ring	Cylinder tube	surface	elongation (etire/ring = tube, not the sphere)
+fN	etire/triangle_creux	Triangle tube	surface	elongation
+fN	etire/reuleaux	Reuleaux tube	surface	elongation
+fN	etire/reuleaux_rev	Reuleaux spindle	surface	elongation
+fN	etire/cercle_apex	Circle + apex	hors article	elongation
+formes	cone_creux_w0	Cone skin	surface	mb_formes: 12 800 to 1 638 400
+formes	reuleaux_rev_w0	Reuleaux spindle	surface	mb_formes: 12 800 and 51 200
+formes	sphere_x0	Sphere	surface	reference (exponent): sphere of gener-points, mb_formes, 12 800 to 204 800
+sphere	sphere	Sphere	surface	stretched or flattened sphere: d read in the key (sphere d=<d>)
+sphere	sphere_w	Noisy sphere	surface	sphere with noise along the normal (bruite_pts.py): W read in the key (sphere w=<W>)
+cone_e	cone_creux_w0	Cone skin	surface	cone skin elongated along its axis, 51 200: e read in the key
+fou	fou	Bishop	modèle	variants (order, rotation, noise, elongation) in the key
+reels	bunny_35947_s0	Bunny	modèle
+reels	hand_327323_s0	Hand	modèle
+reels	dragon_437645_s0	Dragon-a	modèle	dragon of Georgia Tech (Large Geometric Models Archive), 437 645 points
+reels	buddha_543652_s0	Buddha	modèle
+reels	blade_882954_s0	Blade	modèle
+reels	armadillo_172974_s0	Armadillo	modèle
+reels	xyzrgb_dragon_3609600_s0	Dragon-b	modèle	XYZ RGB dragon of Stanford, 3 609 600 points
+reels	xyzrgb_statuette_4999996_s0	Statuette	modèle
+reels	lucy_s0	Lucy	modèle
